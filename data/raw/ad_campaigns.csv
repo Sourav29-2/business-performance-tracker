@@ -1,0 +1,601 @@
+date,campaign_name,platform,impressions,clicks,conversions,spend,revenue,ad_group,creative_type,region
+2024-04-12,Holiday Special,Google Ads,12284.0,256.0,10.0,165.17,1326.03,Retarget,Carousel,Metro
+2024-04-09,Product Launch,Meta Ads,3433.0,78.0,3.0,98.33,,Audience_A,Video,West
+2024-08-23,Summer Sale,Google Ads,19431.0,591.0,39.0,969.34,4760.84,Retarget,Carousel,South
+2024-02-20,Holiday Special,Instagram Ads,4890.0,281.0,22.0,149.82,3134.7,Audience_A,Carousel,Metro
+2024-01-14,Brand Awareness,Meta Ads,24483.0,453.0,38.0,265.45,5252.04,Audience_A,Video,Metro
+2024-02-19,Holiday Special,Meta Ads,41757.0,509.0,65.0,826.81,4639.02,Audience_B,Video,South
+2024-09-26,Holiday Special,Google Ads,9529.0,455.0,43.0,1325.48,4253.32,Audience_B,Image,Metro
+2024-02-10,App Install Drive,Instagram Ads,41774.0,1655.0,118.0,2041.81,2575.98,Audience_A,Image,North
+2024-03-21,Product Launch,Instagram Ads,4561.0,160.0,5.0,425.24,505.14,Audience_A,,Metro
+2024-02-02,App Install Drive,Instagram Ads,6056.0,222.0,32.0,2910.75,3642.39,Audience_B,Carousel,East
+2024-09-11,Product Launch,Google Ads,24419.0,428.0,10.0,894.96,608.66,Retarget,Carousel,South
+2024-04-05,Holiday Special,Meta Ads,2678.0,168.0,8.0,116.33,461.34,Audience_A,Carousel,Metro
+2024-03-26,Holiday Special,Meta Ads,45020.0,3196.0,397.0,3088.69,54004.97,Audience_B,Image,North
+2024-11-26,Brand Awareness,Instagram Ads,31080.0,806.0,60.0,2051.3,7913.7,Audience_A,Carousel,North
+2024-12-24,Product Launch,Google Ads,33562.0,968.0,,891.26,2421.97,Audience_B,Image,North
+2024-08-20,Holiday Special,Google Ads,18675.0,515.0,43.0,644.88,2452.26,Audience_B,Image,South
+2024-03-21,Product Launch,Google Ads,47645.0,586.0,38.0,1222.32,4122.68,Audience_B,Video,West
+2024-02-22,Holiday Special,Meta Ads,33970.0,1218.0,62.0,3054.56,5030.62,Audience_B,Carousel,West
+2024-04-07,Product Launch,Instagram Ads,21666.0,499.0,12.0,986.64,1297.0,Audience_A,Image,West
+2024-12-11,Product Launch,Instagram Ads,9680.0,564.0,39.0,1602.79,1477.23,Retarget,Carousel,West
+2024-05-30,Brand Awareness,Instagram Ads,17371.0,817.0,42.0,598.66,5738.8,Retarget,Video,North
+2024-02-06,Product Launch,,43642.0,2654.0,362.0,7212.82,43940.94,Audience_A,Image,East
+2024-04-25,Product Launch,Google Ads,3557.0,269.0,39.0,325.44,2328.19,Audience_B,Video,East
+2024-07-12,Product Launch,Google Ads,24328.0,1084.0,46.0,1535.13,26850.7,Audience_A,Image,West
+2024-07-13,Summer Sale,Google Ads,9754.0,706.0,72.0,1755.84,6144.68,Retarget,Carousel,Metro
+2024-10-10,Summer Sale,Google Ads,38410.0,2450.0,62.0,7316.62,5027.75,Audience_A,Carousel,West
+2024-02-15,App Install Drive,Meta Ads,,653.0,59.0,1260.77,8699.14,Retarget,Image,Metro
+2024-04-25,App Install Drive,Google Ads,27641.0,1353.0,191.0,3030.82,17974.62,Retarget,Image,East
+2024-10-06,Brand Awareness,Instagram Ads,17538.0,537.0,33.0,1407.84,1246.11,Audience_B,Carousel,South
+2024-09-02,App Install Drive,Meta Ads,30592.0,1615.0,49.0,828.43,4979.69,Retarget,Video,East
+2024-01-20,Summer Sale,Meta Ads,33097.0,548.0,52.0,323.24,4187.44,Audience_B,Carousel,West
+2024-03-03,App Install Drive,Meta Ads,,555.0,32.0,1022.7,1998.87,Audience_B,Video,North
+2024-09-20,App Install Drive,Google Ads,33093.0,1583.0,162.0,3665.01,23791.44,Retarget,Video,Metro
+2024-05-03,,Meta Ads,29251.0,1815.0,95.0,,2898.78,Retarget,Image,East
+2024-05-06,Summer Sale,Google Ads,17896.0,733.0,37.0,538.52,1619.59,Audience_A,Video,South
+2024-08-24,App Install Drive,Google Ads,48893.0,2987.0,,5720.38,3168.67,Audience_A,Carousel,Metro
+2024-03-26,Summer Sale,Google Ads,31445.0,2470.0,105.0,1340.97,12519.92,Audience_B,Image,North
+2024-12-06,Holiday Special,Google Ads,41469.0,554.0,79.0,1505.05,4259.38,Audience_B,Video,Metro
+2024-09-06,Product Launch,Meta Ads,5611.0,297.0,42.0,849.61,5574.91,Audience_A,Image,Metro
+2024-06-08,Product Launch,Meta Ads,6052.0,,41.0,426.39,5943.15,Retarget,Image,North
+2024-11-25,Product Launch,Google Ads,32996.0,548.0,59.0,371.53,3626.54,Audience_A,Carousel,South
+2024-03-30,Brand Awareness,Instagram Ads,18209.0,1070.0,108.0,2882.24,12480.4,Audience_A,Carousel,West
+2024-10-03,App Install Drive,Google Ads,36735.0,2442.0,363.0,3740.03,24815.53,Audience_B,Image,North
+2024-04-05,App Install Drive,Google Ads,3914.0,67.0,9.0,118.13,1146.96,Retarget,Image,North
+2024-12-07,App Install Drive,Instagram Ads,17779.0,1370.0,178.0,1900.55,25700.37,Retarget,Image,West
+2024-08-10,Holiday Special,Instagram Ads,38259.0,1262.0,135.0,3004.74,16592.21,Audience_B,Carousel,Metro
+2024-02-26,App Install Drive,Google Ads,10348.0,637.0,57.0,1442.54,8317.71,Audience_B,Video,South
+2024-01-09,Brand Awareness,Meta Ads,40081.0,1513.0,205.0,1311.03,17780.14,Audience_A,Image,Metro
+2024-12-04,App Install Drive,Google Ads,2324.0,145.0,9.0,102.77,1089.26,Audience_B,Image,North
+2024-06-30,Product Launch,Meta Ads,21652.0,233.0,18.0,,638.03,Audience_B,Carousel,East
+2024-11-12,Summer Sale,Instagram Ads,15683.0,1213.0,83.0,1472.92,11032.18,Audience_A,Carousel,Metro
+2024-04-26,Brand Awareness,Google Ads,21559.0,1011.0,150.0,692.02,13800.16,Audience_A,Image,Metro
+2024-01-20,Summer Sale,Meta Ads,39413.0,1206.0,180.0,2704.23,12590.32,Retarget,Image,North
+2024-01-12,Brand Awareness,Meta Ads,37487.0,1302.0,124.0,904.03,18187.24,Audience_A,Video,West
+2024-07-10,Product Launch,Meta Ads,14216.0,551.0,54.0,648.74,2014.96,Retarget,Image,North
+2024-02-04,App Install Drive,Meta Ads,11136.0,437.0,61.0,1164.67,1578.58,Audience_B,Carousel,Metro
+2024-04-28,Summer Sale,Meta Ads,24833.0,910.0,132.0,2370.82,17025.72,Audience_A,Video,North
+2024-04-07,Summer Sale,Instagram Ads,41943.0,640.0,70.0,,8224.19,Retarget,Image,Metro
+2024-09-15,App Install Drive,Instagram Ads,5809.0,403.0,21.0,655.42,772.61,Audience_A,Image,Metro
+2024-02-20,App Install Drive,Google Ads,46543.0,2479.0,165.0,1943.27,17705.25,Audience_B,Image,North
+2024-06-10,Product Launch,Instagram Ads,42348.0,685.0,84.0,1352.8,6922.1,Audience_B,Image,West
+2024-07-25,App Install Drive,Google Ads,16781.0,892.0,131.0,1802.04,13462.05,Audience_B,Video,East
+2024-11-30,,Instagram Ads,29920.0,1375.0,167.0,2050.62,16845.5,Retarget,Video,West
+2024-02-20,Summer Sale,Google Ads,22833.0,1457.0,41.0,895.55,4128.89,Audience_A,Video,North
+2024-07-23,Product Launch,Instagram Ads,25214.0,478.0,18.0,404.9,1859.65,Retarget,Carousel,North
+2024-12-25,Holiday Special,Google Ads,7782.0,607.0,,643.19,7483.13,Retarget,Carousel,East
+2024-04-01,Brand Awareness,Google Ads,40144.0,1401.0,190.0,1151.44,59767.299999999996,Audience_B,Image,North
+2024-03-13,Brand Awareness,,20262.0,737.0,14.0,1968.34,433.82,Retarget,Image,East
+2024-12-20,App Install Drive,Instagram Ads,29699.0,1063.0,85.0,2517.9,2105.35,Retarget,Carousel,South
+2024-11-07,Product Launch,Instagram Ads,39638.0,480.0,63.0,664.98,4512.77,Retarget,Carousel,East
+2024-07-10,Summer Sale,Instagram Ads,30926.0,502.0,44.0,543.69,2841.54,Audience_A,,North
+2024-01-25,Holiday Special,Meta Ads,27734.0,1411.0,163.0,2672.94,15688.69,Retarget,Image,Metro
+2024-08-23,Product Launch,Meta Ads,49447.0,2470.0,163.0,7326.73,16096.37,Audience_A,Image,West
+2024-10-15,App Install Drive,Meta Ads,12613.0,290.0,16.0,270.7,2185.27,Audience_A,Video,West
+2024-09-03,Product Launch,Instagram Ads,10111.0,180.0,12.0,526.26,1590.19,Retarget,Image,West
+2024-05-13,Summer Sale,Meta Ads,1846.0,87.0,7.0,225.89,326.62,Audience_B,Carousel,North
+2024-04-27,Holiday Special,Instagram Ads,3048.0,160.0,9.0,312.5,360.6,Audience_A,Image,West
+2024-12-21,App Install Drive,Instagram Ads,1009.0,48.0,4.0,48.21,435.98,Retarget,Image,South
+2024-03-24,Summer Sale,Instagram Ads,28534.0,1227.0,90.0,1683.65,12675.49,Audience_A,Image,North
+2024-11-13,Holiday Special,Meta Ads,9384.0,228.0,15.0,642.08,1707.11,Audience_B,Image,East
+2024-02-29,,Instagram Ads,24325.0,1648.0,72.0,1795.05,7371.98,Audience_A,Image,West
+2024-03-02,Holiday Special,Google Ads,44303.0,1844.0,207.0,5069.47,20934.57,Audience_A,Video,North
+2024-12-18,Summer Sale,Google Ads,19381.0,284.0,14.0,527.42,1065.38,Audience_A,Image,South
+2024-03-07,Product Launch,Meta Ads,6408.0,303.0,41.0,748.86,1628.43,Retarget,Carousel,Metro
+2024-04-06,App Install Drive,Google Ads,39141.0,951.0,107.0,1649.94,12636.98,Retarget,Carousel,North
+2024-04-27,App Install Drive,Instagram Ads,41631.0,1880.0,169.0,3225.88,12364.75,Retarget,Image,West
+2024-06-21,Brand Awareness,Instagram Ads,11147.0,534.0,28.0,728.5,1221.02,Retarget,Carousel,East
+2024-11-25,Brand Awareness,Meta Ads,8783.0,398.0,39.0,217.02,5201.67,Retarget,Video,Metro
+2024-12-21,Holiday Special,Google Ads,42948.0,2162.0,213.0,3373.43,24652.14,Audience_A,Carousel,
+2024-10-22,Summer Sale,Meta Ads,12053.0,319.0,13.0,308.09,,Retarget,Carousel,North
+2024-01-01,Product Launch,Instagram Ads,10524.0,352.0,43.0,180.08,2724.26,Audience_A,Carousel,North
+2024-03-03,Holiday Special,Google Ads,9070.0,310.0,35.0,505.47,1721.95,Audience_B,Carousel,South
+2024-12-29,Product Launch,Instagram Ads,46765.0,578.0,34.0,1416.82,1906.94,Audience_B,Image,West
+2024-06-02,Holiday Special,Meta Ads,47163.0,1986.0,183.0,5266.04,16389.31,Audience_A,Image,North
+2024-12-25,Summer Sale,Instagram Ads,25442.0,1678.0,109.0,2803.23,11035.91,Audience_A,Image,East
+2024-10-12,Product Launch,Meta Ads,49302.0,2314.0,207.0,3940.09,17514.59,Audience_A,Video,East
+2024-11-14,Holiday Special,Google Ads,21130.0,,83.0,1115.3,10300.09,Audience_A,Carousel,East
+2024-02-24,Holiday Special,Meta Ads,46368.0,1184.0,59.0,2580.8,1331.18,Retarget,Image,North
+2024-02-23,Summer Sale,Instagram Ads,25160.0,1232.0,140.0,3096.37,20794.86,Audience_A,Carousel,East
+2024-10-14,Product Launch,Google Ads,7150.0,388.0,44.0,1016.68,1582.28,Audience_B,Image,South
+2024-02-05,App Install Drive,Meta Ads,23419.0,784.0,99.0,1103.6,2420.52,Audience_B,Image,Metro
+2024-01-20,App Install Drive,Google Ads,8083.0,205.0,30.0,502.13,1045.53,Audience_B,Video,North
+2024-06-06,Product Launch,Meta Ads,36954.0,1695.0,197.0,3808.86,14249.31,Retarget,Image,
+2024-07-19,Product Launch,Meta Ads,12372.0,722.0,78.0,1845.76,,Audience_B,Video,Metro
+2024-02-11,Holiday Special,Google Ads,23180.0,1288.0,164.0,1308.68,3514.43,Audience_B,Video,North
+2024-01-27,Summer Sale,Instagram Ads,31987.0,1737.0,146.0,3358.03,18827.27,Audience_B,Carousel,South
+2024-07-08,Brand Awareness,Meta Ads,20250.0,330.0,39.0,221.31,5023.99,Audience_B,Video,East
+2024-01-11,Holiday Special,Google Ads,29769.0,1124.0,161.0,941.35,13344.99,Retarget,Carousel,East
+2024-09-06,Holiday Special,Instagram Ads,16850.0,1166.0,168.0,,16973.58,Retarget,Carousel,West
+2024-03-13,Summer Sale,Google Ads,10130.0,525.0,41.0,362.16,6172.45,,Image,Metro
+2024-04-17,Holiday Special,Instagram Ads,24051.0,848.0,27.0,2368.7,1020.23,Audience_B,Video,South
+2024-11-25,Summer Sale,Instagram Ads,,180.0,21.0,377.53,2492.17,Audience_A,Carousel,West
+2024-07-16,Summer Sale,Meta Ads,26064.0,1983.0,49.0,4489.39,6873.83,Audience_A,Carousel,East
+2024-10-08,App Install Drive,Meta Ads,25070.0,772.0,108.0,2260.14,15417.5,Audience_B,Carousel,Metro
+2024-03-22,Holiday Special,Instagram Ads,1614.0,20.0,1.0,21.5,35.67,Retarget,Video,East
+2024-04-07,Product Launch,Google Ads,41998.0,1346.0,121.0,3333.78,7433.98,Retarget,Video,West
+2024-07-28,Summer Sale,Google Ads,9502.0,402.0,59.0,201.24,2602.58,Audience_B,Video,South
+2024-09-30,Product Launch,Instagram Ads,46084.0,2935.0,212.0,4988.59,21534.05,,Video,West
+2024-08-23,Summer Sale,Meta Ads,13676.0,837.0,17.0,1396.35,996.38,Audience_B,Image,West
+2024-11-19,Brand Awareness,Meta Ads,25557.0,336.0,11.0,496.97,397.95,Audience_A,Image,North
+2024-07-05,Brand Awareness,Google Ads,33123.0,1299.0,,3717.52,14052.62,Audience_A,Image,East
+2024-11-28,Brand Awareness,Google Ads,49988.0,2773.0,274.0,4940.71,13696.46,Retarget,Carousel,West
+2024-08-13,Summer Sale,Meta Ads,15199.0,524.0,14.0,1531.52,1888.49,Audience_A,Image,South
+2024-04-08,Holiday Special,Meta Ads,8657.0,398.0,33.0,1190.35,4510.0,Audience_A,Image,East
+2024-08-14,App Install Drive,,38443.0,1945.0,62.0,5239.15,3380.74,Retarget,Image,North
+2024-01-29,Summer Sale,Instagram Ads,29841.0,1989.0,209.0,3733.64,6543.43,Audience_A,Video,West
+2024-05-03,Product Launch,Google Ads,10903.0,630.0,18.0,1655.65,1518.64,Audience_B,Video,Metro
+2024-08-11,App Install Drive,Instagram Ads,7183.0,356.0,19.0,959.98,2349.64,Audience_B,Carousel,South
+2024-06-16,Holiday Special,Google Ads,40692.0,2791.0,308.0,6141.18,30929.2,Retarget,Carousel,North
+2024-07-06,App Install Drive,Instagram Ads,48638.0,503.0,63.0,539.0,8702.26,Audience_A,Video,North
+2024-03-22,Holiday Special,Meta Ads,27123.0,283.0,16.0,577.98,2360.87,Audience_B,Image,Metro
+2024-01-17,Brand Awareness,Google Ads,48517.0,547.0,41.0,1422.37,2910.17,Retarget,Video,East
+2024-11-30,App Install Drive,Google Ads,48295.0,2877.0,82.0,5625.76,5327.11,Audience_B,Video,West
+2024-04-29,,Meta Ads,22195.0,1386.0,51.0,3320.38,1183.01,Audience_B,Video,Metro
+2024-02-02,Product Launch,Instagram Ads,12745.0,371.0,55.0,580.78,4327.42,Audience_B,Carousel,South
+2024-02-08,App Install Drive,Google Ads,4093.0,78.0,,226.83,240.69,Retarget,Video,West
+2024-01-21,App Install Drive,Instagram Ads,33196.0,2618.0,191.0,7160.88,9529.77,Audience_B,Carousel,North
+2024-06-11,Summer Sale,Google Ads,19639.0,943.0,38.0,951.73,1210.35,Audience_B,Carousel,West
+2024-01-08,Product Launch,Meta Ads,18343.0,561.0,77.0,1637.43,3396.44,Audience_B,Carousel,East
+2024-01-15,Summer Sale,Meta Ads,29541.0,,130.0,1715.25,10907.95,Audience_B,Carousel,North
+2024-11-14,App Install Drive,Google Ads,37935.0,1613.0,174.0,2401.54,25527.71,Audience_B,Carousel,Metro
+2024-06-14,,Google Ads,21581.0,1587.0,181.0,3765.8,7053.55,Audience_A,Image,West
+2024-03-16,Summer Sale,Meta Ads,49787.0,1703.0,,4858.82,6029.89,Retarget,Video,West
+2024-08-12,Summer Sale,Google Ads,24116.0,373.0,26.0,310.26,2438.29,Audience_A,Video,North
+2024-06-22,Brand Awareness,Meta Ads,10078.0,573.0,82.0,464.45,11193.72,Retarget,Video,South
+2024-01-09,Summer Sale,Instagram Ads,26291.0,1865.0,210.0,4670.56,13466.99,Retarget,Image,South
+2024-09-07,Product Launch,Meta Ads,34662.0,1908.0,168.0,4443.68,5142.8,Audience_B,Video,South
+2024-01-12,Holiday Special,Google Ads,27745.0,916.0,74.0,2162.4,9867.03,Audience_A,Image,
+2024-11-04,Product Launch,Meta Ads,1661.0,55.0,4.0,95.33,122.39,Audience_B,Video,East
+2024-08-30,Product Launch,Google Ads,31027.0,688.0,99.0,1059.36,12871.18,Audience_A,Video,North
+2024-10-19,Holiday Special,Meta Ads,5703.0,291.0,6.0,433.24,592.83,Audience_B,Image,East
+2024-11-30,Brand Awareness,Meta Ads,18778.0,560.0,37.0,817.39,2980.56,Retarget,Video,East
+2024-01-21,Summer Sale,Instagram Ads,42899.0,1548.0,134.0,2372.43,3884.29,Audience_B,Video,South
+2024-02-10,Holiday Special,Google Ads,36923.0,1901.0,78.0,2809.12,11389.84,Retarget,Video,North
+2024-03-06,Product Launch,Google Ads,22927.0,1190.0,85.0,1300.16,4293.15,Audience_A,Carousel,North
+2024-01-10,Product Launch,Meta Ads,12083.0,821.0,62.0,920.99,6214.19,Audience_B,Video,Metro
+2024-01-01,Summer Sale,Meta Ads,7116.0,336.0,40.0,760.52,3121.12,,Carousel,Metro
+2024-07-25,Holiday Special,Instagram Ads,1968.0,92.0,13.0,55.05,466.37,Audience_A,Video,South
+2024-07-16,App Install Drive,Google Ads,10200.0,519.0,56.0,775.1,4613.65,Retarget,Image,North
+2024-09-07,Product Launch,Meta Ads,16398.0,685.0,59.0,1179.65,6294.85,Audience_B,Image,South
+2024-12-05,App Install Drive,Meta Ads,43324.0,718.0,77.0,1155.53,10230.1,Audience_B,Carousel,South
+2024-03-26,Brand Awareness,Google Ads,23473.0,263.0,13.0,677.8,1721.19,Retarget,Carousel,South
+2024-03-16,Product Launch,Google Ads,32890.0,2495.0,318.0,5407.73,30220.84,Audience_B,Image,North
+2024-08-07,Brand Awareness,Meta Ads,8848.0,703.0,82.0,510.52,4717.39,Audience_B,Carousel,North
+2024-11-19,Brand Awareness,Google Ads,27213.0,1106.0,151.0,2980.37,9246.55,Audience_B,Video,West
+2024-12-30,Product Launch,Google Ads,4726.0,255.0,25.0,486.69,1736.36,Audience_B,Video,North
+2024-04-02,Summer Sale,Google Ads,23443.0,258.0,24.0,237.65,2484.84,Audience_A,Image,East
+2024-09-21,Product Launch,Google Ads,32348.0,2166.0,73.0,1889.79,6457.66,Audience_B,Video,West
+2024-10-26,Holiday Special,Instagram Ads,27987.0,2151.0,48.0,2128.3,1007.19,Retarget,Carousel,South
+2024-10-29,App Install Drive,Instagram Ads,45814.0,1090.0,89.0,1075.17,3704.46,Audience_A,Carousel,
+2024-02-21,Product Launch,Google Ads,43641.0,1658.0,243.0,4241.06,21365.18,Retarget,Carousel,South
+2024-09-19,Holiday Special,Meta Ads,25489.0,585.0,81.0,913.37,2536.52,Retarget,Image,North
+2024-11-05,Summer Sale,Google Ads,23668.0,1233.0,155.0,3342.07,7695.81,Audience_B,Carousel,East
+2024-01-09,Brand Awareness,Meta Ads,7295.0,253.0,12.0,620.18,668.7,Audience_A,Image,South
+2024-01-19,Holiday Special,Instagram Ads,38778.0,2081.0,163.0,4092.33,6820.22,Audience_B,Image,South
+2024-04-17,Brand Awareness,Google Ads,42621.0,496.0,51.0,1000.8,4644.6,Retarget,Image,North
+2024-05-17,Summer Sale,Meta Ads,8421.0,167.0,9.0,332.77,970.73,Audience_A,Image,
+2024-02-11,App Install Drive,Instagram Ads,45311.0,860.0,28.0,1987.33,2665.33,Audience_A,Image,East
+2024-06-15,App Install Drive,Meta Ads,15210.0,579.0,39.0,786.8,3908.98,Audience_A,Image,West
+2024-09-25,Summer Sale,Meta Ads,35503.0,1972.0,176.0,2584.97,11139.08,Audience_A,Carousel,Metro
+2024-11-21,Brand Awareness,Instagram Ads,10686.0,454.0,12.0,865.21,1733.9,Audience_B,Video,North
+2024-11-28,App Install Drive,Instagram Ads,24197.0,1004.0,118.0,1374.4,12559.75,Retarget,Image,South
+2024-01-03,App Install Drive,Instagram Ads,42323.0,,122.0,838.51,6516.77,Retarget,Video,Metro
+2024-08-18,Summer Sale,Google Ads,17163.0,535.0,28.0,749.18,879.02,Audience_B,Video,Metro
+2024-09-05,Summer Sale,Google Ads,43685.0,,176.0,3227.71,24555.69,Retarget,Carousel,West
+2024-05-22,Holiday Special,Google Ads,13329.0,636.0,64.0,1390.14,5710.24,Audience_B,Carousel,North
+2024-05-13,Product Launch,Instagram Ads,25226.0,558.0,61.0,761.81,8956.59,Audience_B,Image,Metro
+2024-09-12,Brand Awareness,Google Ads,30984.0,2311.0,192.0,4658.13,22929.65,Audience_B,Image,Metro
+2024-01-25,App Install Drive,Google Ads,18347.0,357.0,51.0,668.96,7423.4,,Image,South
+2024-04-05,Holiday Special,Google Ads,36262.0,1989.0,95.0,4075.4,9929.98,Retarget,Video,West
+2024-10-13,Product Launch,Google Ads,40256.0,566.0,84.0,364.76,9269.78,Retarget,Video,South
+2024-03-23,Summer Sale,Instagram Ads,29861.0,853.0,36.0,1901.38,3612.48,Audience_A,Image,West
+2024-09-16,Summer Sale,Google Ads,34187.0,1603.0,120.0,1325.32,16231.03,Retarget,Image,West
+2024-03-02,App Install Drive,Instagram Ads,28605.0,1943.0,224.0,4708.4,4801.23,Retarget,Carousel,West
+2024-03-02,Product Launch,Google Ads,24177.0,1394.0,62.0,2854.03,3847.41,Audience_B,Video,Metro
+2024-08-29,App Install Drive,Google Ads,1671.0,73.0,2.0,136.5,158.14,Audience_A,Video,Metro
+2024-11-03,App Install Drive,Meta Ads,38487.0,2371.0,194.0,3413.58,13828.69,Audience_B,Video,West
+2024-02-11,App Install Drive,Meta Ads,31911.0,2076.0,126.0,4609.42,9687.94,Audience_A,Image,North
+2024-01-29,Summer Sale,Meta Ads,26364.0,1786.0,150.0,2618.05,11777.43,Audience_B,Video,West
+2024-03-19,Summer Sale,Instagram Ads,31111.0,2463.0,191.0,1526.02,4764.08,Audience_A,Carousel,Metro
+2024-03-27,Product Launch,,36479.0,455.0,39.0,668.39,3122.07,Audience_A,Carousel,East
+2024-08-15,Product Launch,Instagram Ads,29138.0,1131.0,103.0,2913.84,2980.06,Retarget,Carousel,East
+2024-05-17,Holiday Special,Google Ads,32182.0,785.0,28.0,1599.46,3379.67,,Image,North
+2024-06-17,Summer Sale,Meta Ads,47857.0,3154.0,183.0,9304.07,17978.76,Retarget,Video,South
+2024-06-29,Holiday Special,Meta Ads,24953.0,641.0,43.0,1012.9,3316.27,Retarget,Video,North
+2024-04-23,,Meta Ads,13258.0,755.0,46.0,2037.12,2465.42,Audience_A,Carousel,North
+2024-01-18,App Install Drive,Google Ads,43719.0,980.0,89.0,2902.44,12625.58,Audience_B,Image,West
+2024-10-11,App Install Drive,Meta Ads,25858.0,2005.0,167.0,1757.76,10773.15,Audience_B,Image,Metro
+2024-10-04,Product Launch,Google Ads,9894.0,172.0,6.0,126.32,570.19,Audience_A,Image,East
+2024-10-07,App Install Drive,Instagram Ads,26860.0,1925.0,108.0,1895.9,14512.62,Audience_B,Video,North
+2024-12-19,Product Launch,Google Ads,26498.0,1540.0,105.0,2843.98,9254.77,Audience_B,Image,East
+2024-08-21,Brand Awareness,Meta Ads,20873.0,1317.0,142.0,3148.5,18382.77,Audience_B,Image,North
+2024-03-10,Product Launch,Google Ads,39019.0,2362.0,319.0,4682.93,22616.57,Audience_B,Carousel,Metro
+2024-11-05,App Install Drive,Meta Ads,34848.0,1294.0,93.0,3475.24,8027.23,Audience_B,,West
+2024-01-03,App Install Drive,Meta Ads,17029.0,1129.0,62.0,2893.2,,Retarget,Video,South
+2024-12-31,Product Launch,Meta Ads,38861.0,959.0,122.0,1726.91,8363.12,Audience_A,Video,South
+2024-12-15,Summer Sale,Instagram Ads,20194.0,1334.0,159.0,3113.61,9369.5,Audience_A,Video,West
+2024-06-09,Summer Sale,Meta Ads,49998.0,2501.0,241.0,2403.94,16168.84,Retarget,Carousel,West
+2024-02-19,Product Launch,Google Ads,36525.0,1689.0,99.0,4816.52,5317.15,Retarget,Image,Metro
+2024-10-28,Brand Awareness,Instagram Ads,43963.0,2909.0,231.0,4966.89,8628.4,Audience_A,Image,Metro
+2024-09-16,Brand Awareness,Instagram Ads,43821.0,613.0,30.0,507.79,2155.46,Audience_A,Image,West
+2024-03-24,Summer Sale,Google Ads,38766.0,1057.0,145.0,1187.93,8026.25,Audience_B,Video,West
+2024-06-30,Brand Awareness,Google Ads,42800.0,1888.0,46.0,1239.72,6340.5,Audience_A,Video,West
+2024-01-21,Holiday Special,Meta Ads,8927.0,431.0,15.0,1166.0,,Audience_A,Carousel,South
+2024-06-02,Holiday Special,Meta Ads,29228.0,1630.0,74.0,3118.72,5943.03,Audience_A,Image,South
+2024-12-10,App Install Drive,Google Ads,8345.0,504.0,37.0,363.94,4028.86,Audience_A,Image,
+2024-10-15,Summer Sale,Google Ads,24481.0,1174.0,144.0,2197.84,14353.49,Audience_A,Video,West
+2024-07-16,Brand Awareness,Google Ads,18921.0,1068.0,51.0,794.49,6734.97,Audience_B,Image,Metro
+2024-05-04,Holiday Special,Instagram Ads,17994.0,,29.0,245.84,1555.0,Audience_B,Carousel,South
+2024-01-20,Brand Awareness,Instagram Ads,31798.0,2275.0,302.0,2495.65,23755.66,Audience_B,Video,Metro
+2024-02-27,Holiday Special,Meta Ads,17280.0,286.0,18.0,344.94,1274.3,Audience_A,Carousel,South
+2024-08-14,Holiday Special,Instagram Ads,39314.0,2527.0,367.0,2550.79,32308.06,Audience_A,Carousel,South
+2024-10-23,Holiday Special,Google Ads,22038.0,522.0,71.0,939.85,5551.38,Audience_A,Carousel,North
+2024-09-24,Brand Awareness,Instagram Ads,1282.0,37.0,5.0,31.52,231.31,Retarget,Image,East
+2024-01-08,App Install Drive,Instagram Ads,3591.0,65.0,7.0,84.45,1039.46,Audience_A,Video,East
+2024-04-18,App Install Drive,Google Ads,2283.0,182.0,26.0,389.54,958.81,Audience_B,Image,South
+2024-11-20,Summer Sale,Instagram Ads,25217.0,392.0,45.0,379.66,5920.34,Audience_A,Image,West
+2024-05-13,Product Launch,Google Ads,27475.0,878.0,46.0,2237.26,6181.34,Retarget,Video,West
+2024-10-12,Brand Awareness,Google Ads,26556.0,1046.0,144.0,12286.199999999999,6460.4,Audience_B,Video,North
+2024-03-15,Summer Sale,Instagram Ads,19058.0,1316.0,69.0,760.37,8011.47,Audience_B,Image,Metro
+2024-03-06,Product Launch,Instagram Ads,39547.0,1024.0,131.0,1226.95,13568.28,Retarget,Video,North
+2024-01-04,Brand Awareness,Google Ads,7370.0,467.0,34.0,1119.92,4673.95,Retarget,Video,Metro
+2024-02-08,Summer Sale,Instagram Ads,22125.0,1260.0,117.0,979.62,9139.71,Audience_A,Carousel,South
+2024-02-07,,Google Ads,39429.0,2608.0,214.0,1421.36,16004.57,Audience_B,Carousel,East
+2024-09-26,Brand Awareness,Meta Ads,16282.0,1104.0,122.0,2868.91,18011.33,Retarget,Video,North
+2024-07-24,Summer Sale,Instagram Ads,14074.0,1000.0,34.0,2259.21,3069.89,Retarget,Image,West
+2024-10-12,Summer Sale,Google Ads,30492.0,939.0,55.0,2214.15,1444.22,Audience_A,Video,
+2024-03-08,Holiday Special,Meta Ads,6374.0,98.0,5.0,243.67,122.54,Audience_A,Image,North
+2024-02-04,Product Launch,Meta Ads,14615.0,996.0,97.0,784.18,3123.54,Audience_B,Image,Metro
+2024-11-19,Product Launch,Google Ads,,1368.0,83.0,2170.32,10010.16,Audience_B,Image,Metro
+2024-12-26,Product Launch,Meta Ads,25370.0,1044.0,127.0,2191.37,13707.8,Audience_A,Video,Metro
+2024-12-13,Holiday Special,Meta Ads,1789.0,51.0,4.0,150.94,219.86,Audience_A,Carousel,West
+2024-09-18,Summer Sale,Meta Ads,29933.0,394.0,15.0,469.66,2194.49,Audience_A,Image,West
+2024-04-02,App Install Drive,Google Ads,18839.0,558.0,26.0,999.62,538.61,Retarget,Video,East
+2024-10-28,Summer Sale,Meta Ads,31502.0,2084.0,196.0,3713.0,11398.1,Retarget,Image,South
+2024-08-20,Summer Sale,Google Ads,34623.0,1634.0,219.0,3164.97,5224.65,Audience_A,Image,North
+2024-07-10,Product Launch,Meta Ads,45199.0,1786.0,131.0,4945.48,14779.98,Retarget,Carousel,Metro
+2024-09-24,App Install Drive,Google Ads,4321.0,261.0,34.0,131.87,3851.67,Audience_A,Video,West
+2024-08-02,Summer Sale,Instagram Ads,39211.0,1445.0,114.0,2055.7,4073.59,Audience_B,Video,South
+2024-03-24,Summer Sale,Google Ads,6889.0,391.0,42.0,549.28,4081.39,Audience_B,Carousel,North
+2024-09-22,Brand Awareness,Instagram Ads,41486.0,2952.0,336.0,2365.72,46139.16,Audience_B,Image,North
+2024-06-14,Product Launch,Meta Ads,29669.0,1402.0,109.0,996.8,7839.06,Audience_B,Image,North
+2024-12-22,App Install Drive,Meta Ads,8446.0,567.0,16.0,832.63,2091.83,Audience_A,Carousel,North
+2024-04-08,App Install Drive,Instagram Ads,37027.0,956.0,66.0,1553.79,6290.11,Audience_A,Image,South
+2024-02-10,Product Launch,Meta Ads,21384.0,1000.0,86.0,914.07,8939.38,Retarget,Image,West
+2024-02-25,Summer Sale,,41379.0,1511.0,31.0,2213.14,3810.63,Retarget,Carousel,Metro
+2024-10-31,Summer Sale,Meta Ads,27039.0,2140.0,169.0,4752.27,6467.95,Audience_A,Video,West
+2024-11-20,Product Launch,Instagram Ads,43138.0,1062.0,149.0,1630.57,10639.56,Retarget,Image,West
+2024-09-18,Product Launch,Google Ads,3169.0,57.0,8.0,73.24,1083.94,Retarget,Image,South
+2024-07-14,,Google Ads,21538.0,1664.0,117.0,2435.73,7517.29,Audience_A,Image,Metro
+2024-03-08,App Install Drive,Google Ads,11913.0,259.0,13.0,672.46,861.95,Audience_A,Image,Metro
+2024-12-19,App Install Drive,Instagram Ads,44949.0,2580.0,130.0,6647.94,11807.59,Audience_B,Image,Metro
+2024-04-01,App Install Drive,Instagram Ads,27762.0,680.0,82.0,1588.78,4843.22,Audience_A,Carousel,South
+2024-08-01,Summer Sale,Meta Ads,19951.0,254.0,20.0,471.82,992.15,Retarget,Image,Metro
+2024-03-04,Product Launch,Google Ads,4630.0,328.0,12.0,812.22,434.72,Audience_B,,Metro
+2024-07-02,Holiday Special,Google Ads,14893.0,304.0,24.0,897.55,1988.23,Audience_B,Video,West
+2024-12-17,Brand Awareness,Meta Ads,13991.0,622.0,59.0,1656.97,8702.27,Retarget,Image,East
+2024-03-22,Holiday Special,Instagram Ads,42862.0,3297.0,151.0,2549.11,19783.27,Retarget,Carousel,West
+2024-12-02,Summer Sale,Google Ads,3490.0,42.0,6.0,44.18,692.54,Audience_A,Carousel,East
+2024-04-23,App Install Drive,Meta Ads,23313.0,1265.0,131.0,3225.11,8297.93,Retarget,Carousel,South
+2024-02-04,Summer Sale,Meta Ads,11503.0,915.0,28.0,462.8,720.75,Retarget,Carousel,East
+2024-10-18,Summer Sale,Google Ads,21620.0,1356.0,162.0,2910.45,19374.4,Audience_A,Carousel,Metro
+2024-06-12,,Meta Ads,22281.0,343.0,25.0,520.59,714.53,Retarget,Carousel,North
+2024-12-20,Product Launch,Meta Ads,3092.0,237.0,20.0,295.99,599.84,Audience_A,Image,South
+2024-06-10,Brand Awareness,Meta Ads,47092.0,2669.0,126.0,7095.54,9093.39,Audience_B,Video,South
+2024-08-02,Product Launch,Meta Ads,29454.0,760.0,78.0,2240.06,7679.42,Audience_A,Carousel,Metro
+2024-02-22,Product Launch,Google Ads,17566.0,794.0,62.0,1559.94,6275.76,,Video,North
+2024-02-21,Holiday Special,Meta Ads,17237.0,1164.0,144.0,2189.78,63087.9,Audience_B,Video,West
+2024-07-23,Product Launch,Instagram Ads,38713.0,2619.0,298.0,3087.45,21550.78,Audience_B,Carousel,South
+2024-08-28,Brand Awareness,Google Ads,28990.0,1473.0,118.0,1989.92,16786.48,Audience_B,Video,North
+2024-11-15,App Install Drive,Instagram Ads,33402.0,1655.0,219.0,3193.36,30207.98,Audience_A,Image,East
+2024-11-02,App Install Drive,Instagram Ads,45452.0,823.0,20.0,1573.22,2818.44,Audience_A,Video,West
+2024-08-04,Brand Awareness,Instagram Ads,34002.0,1926.0,280.0,4627.4,40208.13,Retarget,Image,Metro
+2024-10-07,Summer Sale,Google Ads,2316.0,30.0,2.0,86.76,170.1,Retarget,Carousel,West
+2024-02-10,Product Launch,Instagram Ads,6355.0,64.0,8.0,61.76,734.15,Audience_B,Video,East
+2024-04-09,Brand Awareness,Google Ads,35773.0,897.0,96.0,1811.38,5605.36,,Video,East
+2024-08-03,Holiday Special,Meta Ads,20604.0,1189.0,96.0,2316.1,2985.06,Retarget,Video,West
+2024-08-22,Product Launch,Google Ads,3100.0,180.0,9.0,499.98,1160.77,Audience_A,Image,South
+2024-12-02,Holiday Special,Meta Ads,63519.0,2432.0,216.0,4834.4,4598.66,Audience_B,Carousel,North
+2024-06-19,Summer Sale,Meta Ads,21307.0,891.0,48.0,935.12,1780.67,Audience_B,Video,North
+2024-10-09,App Install Drive,Meta Ads,31116.0,889.0,19.0,1096.38,2289.66,Retarget,Carousel,North
+2024-01-07,Holiday Special,Google Ads,21963.0,1062.0,142.0,2324.67,12936.94,Audience_B,Carousel,Metro
+2024-09-20,,Instagram Ads,46671.0,681.0,33.0,760.34,2736.69,Audience_A,Image,East
+2024-03-19,Holiday Special,Instagram Ads,34398.0,,332.0,4157.93,48193.08,Audience_B,Video,North
+2024-01-28,Summer Sale,Google Ads,44369.0,3226.0,419.0,4154.66,23426.65,Retarget,Video,West
+2024-06-29,Holiday Special,Instagram Ads,34840.0,2658.0,169.0,6146.5,15217.72,Retarget,Carousel,East
+2024-06-07,Summer Sale,Meta Ads,17241.0,181.0,18.0,293.07,674.2,Audience_B,Video,North
+2024-08-13,App Install Drive,Meta Ads,45605.0,3032.0,241.0,,18380.13,Audience_A,Video,Metro
+2024-08-09,,Meta Ads,1492.0,20.0,2.0,59.06,246.22,Audience_B,,West
+2024-01-11,Holiday Special,Meta Ads,32279.0,1241.0,178.0,2241.68,8630.38,Audience_A,Carousel,West
+2024-12-22,Summer Sale,Meta Ads,31873.0,350.0,44.0,815.61,2910.83,Retarget,Carousel,South
+2024-09-29,Product Launch,Instagram Ads,6366.0,238.0,31.0,578.99,1869.3,Audience_A,Video,South
+2024-04-03,Summer Sale,Instagram Ads,37435.0,1855.0,223.0,,4810.87,Retarget,Image,East
+2024-03-14,Holiday Special,Google Ads,25532.0,652.0,40.0,1708.31,4590.08,Audience_B,Carousel,East
+2024-03-31,App Install Drive,Instagram Ads,21331.0,1202.0,42.0,1469.1,3012.19,Audience_A,Image,East
+2024-06-03,Brand Awareness,Instagram Ads,21208.0,1155.0,36.0,671.68,990.05,Audience_A,Image,Metro
+2024-12-24,Product Launch,Meta Ads,46740.0,1288.0,120.0,1798.62,12643.44,Audience_B,Image,South
+2024-04-23,Summer Sale,Meta Ads,33598.0,1525.0,74.0,910.92,1826.5,Audience_B,Image,West
+2024-10-04,Brand Awareness,Google Ads,13996.0,844.0,78.0,1324.03,4869.07,Audience_A,Image,West
+2024-04-18,Holiday Special,Instagram Ads,46607.0,1774.0,211.0,4537.72,28602.18,Retarget,Carousel,South
+2024-08-29,Holiday Special,Google Ads,29783.0,2080.0,97.0,1410.02,2810.19,Audience_A,Image,East
+2024-09-27,Product Launch,Google Ads,46095.0,614.0,,1494.95,4608.68,Audience_A,Carousel,East
+2024-01-04,Product Launch,Meta Ads,8415.0,254.0,35.0,375.81,3187.49,Audience_A,Image,Metro
+2024-06-17,Summer Sale,Google Ads,43633.0,1048.0,48.0,550.44,3689.89,Audience_A,Video,Metro
+2024-06-27,Holiday Special,Meta Ads,20624.0,1431.0,107.0,1799.24,6664.86,Retarget,Carousel,West
+2024-01-25,Product Launch,Instagram Ads,8214.0,545.0,80.0,1300.16,5689.23,Audience_B,Image,East
+2024-05-28,Summer Sale,Instagram Ads,4273.0,48.0,2.0,86.11,109.9,Retarget,Carousel,South
+2024-01-10,Summer Sale,Google Ads,12156.0,598.0,72.0,1358.19,3050.76,Retarget,Image,East
+2024-03-21,Summer Sale,Instagram Ads,,1843.0,203.0,4280.28,26800.02,Audience_B,Carousel,East
+2024-03-21,Brand Awareness,Instagram Ads,22644.0,564.0,60.0,503.83,2127.22,Audience_A,Image,North
+2024-02-18,Holiday Special,Instagram Ads,13112.0,480.0,19.0,1183.45,2194.08,Audience_A,Carousel,North
+2024-12-04,Product Launch,Instagram Ads,5769.0,234.0,11.0,529.35,1388.49,Audience_B,Video,North
+2024-06-16,Product Launch,Google Ads,45367.0,3193.0,138.0,7982.53,12675.56,Audience_A,Image,East
+2024-07-22,Product Launch,Instagram Ads,17835.0,958.0,58.0,2434.3,4941.43,Audience_B,Image,West
+2024-11-23,Product Launch,Meta Ads,47289.0,1292.0,53.0,1249.73,1196.39,,Carousel,East
+2024-02-22,Product Launch,Google Ads,11808.0,843.0,83.0,942.33,5499.67,Retarget,Image,North
+2024-02-19,Summer Sale,Instagram Ads,27049.0,659.0,45.0,1947.43,,Audience_B,Image,East
+2024-03-19,Product Launch,Meta Ads,16166.0,650.0,95.0,434.69,8305.96,Audience_A,Image,South
+2024-01-17,Brand Awareness,Meta Ads,26917.0,1315.0,58.0,2571.43,2701.48,Audience_B,Image,West
+2024-06-25,Holiday Special,Instagram Ads,23625.0,1035.0,56.0,1261.31,5901.18,Retarget,Carousel,South
+2024-01-22,Brand Awareness,Instagram Ads,30340.0,2269.0,65.0,3575.8,7179.49,Retarget,Carousel,East
+2024-03-24,Product Launch,Instagram Ads,20233.0,1199.0,82.0,2289.07,6444.32,Audience_B,Video,Metro
+2024-12-17,Summer Sale,Instagram Ads,41387.0,3156.0,106.0,2799.6,15138.47,Retarget,Video,Metro
+2024-05-29,Product Launch,Google Ads,,1143.0,83.0,615.49,7949.77,Retarget,Video,West
+2024-10-31,Summer Sale,Instagram Ads,12336.0,848.0,37.0,1849.62,5439.4,Audience_A,Video,West
+2024-05-24,Brand Awareness,Meta Ads,20874.0,1509.0,46.0,3799.62,6070.69,Retarget,Video,South
+2024-05-11,App Install Drive,Instagram Ads,3962.0,203.0,20.0,425.13,1029.26,Audience_A,Carousel,
+2024-07-30,App Install Drive,Instagram Ads,38887.0,1064.0,50.0,1252.34,2609.14,Audience_A,Image,West
+2024-10-22,Product Launch,Google Ads,18568.0,1060.0,32.0,3051.45,4128.13,Audience_B,Carousel,South
+2024-02-07,Product Launch,Instagram Ads,35761.0,1643.0,86.0,4878.31,4978.92,Retarget,Image,East
+2024-07-27,Summer Sale,Google Ads,17678.0,509.0,34.0,1393.83,3625.77,Audience_B,Carousel,North
+2024-02-25,Product Launch,Google Ads,5458.0,298.0,38.0,521.08,3403.03,Audience_B,,South
+2024-04-16,App Install Drive,Instagram Ads,8352.0,201.0,19.0,305.34,1539.73,Audience_B,Video,East
+2024-03-28,Holiday Special,Instagram Ads,14261.0,154.0,11.0,432.75,379.99,Audience_A,Carousel,East
+2024-05-12,Summer Sale,Meta Ads,36436.0,2472.0,192.0,6216.12,4038.79,Audience_A,Video,East
+2024-05-19,Holiday Special,Instagram Ads,33828.0,1176.0,150.0,2908.52,9002.02,Audience_B,Carousel,North
+2024-02-01,App Install Drive,Meta Ads,20238.0,530.0,32.0,1462.21,962.99,Audience_B,Image,South
+2024-04-18,Product Launch,Instagram Ads,33854.0,2324.0,305.0,27549.75,23514.7,Audience_B,,Metro
+2024-08-01,Summer Sale,Google Ads,24199.0,1417.0,70.0,1124.93,2904.09,Retarget,Image,Metro
+2024-04-13,App Install Drive,Meta Ads,45049.0,1386.0,125.0,1889.22,9230.77,Audience_A,Video,West
+2024-05-01,Brand Awareness,Instagram Ads,47313.0,2485.0,128.0,1601.16,9066.79,Retarget,Video,North
+2024-05-26,Holiday Special,Instagram Ads,20389.0,1447.0,156.0,2213.42,18402.9,Audience_A,Image,North
+2024-12-19,Product Launch,Google Ads,5188.0,245.0,8.0,,281.89,Audience_B,Image,South
+2024-10-21,Brand Awareness,Google Ads,16810.0,408.0,35.0,631.66,782.46,Retarget,Image,Metro
+2024-01-17,Product Launch,Google Ads,41142.0,2961.0,144.0,6770.63,19382.87,Retarget,Image,East
+2024-11-05,Holiday Special,Google Ads,65371.0,4512.0,374.0,6019.33,45965.56,Audience_A,Image,North
+2024-07-24,App Install Drive,Instagram Ads,30100.0,1321.0,28.0,2013.66,2917.9,Retarget,Video,North
+2024-05-25,Product Launch,Meta Ads,28374.0,1359.0,198.0,905.65,20647.71,Audience_B,Video,West
+2024-06-21,Brand Awareness,Meta Ads,23463.0,1782.0,45.0,2879.65,1309.52,Audience_A,Image,West
+2024-07-24,Product Launch,Instagram Ads,23387.0,308.0,20.0,869.55,1385.99,Audience_B,Carousel,West
+2024-03-02,Summer Sale,Google Ads,45535.0,2203.0,63.0,5323.08,6040.61,Retarget,Video,Metro
+2024-12-22,App Install Drive,Meta Ads,21176.0,233.0,10.0,531.96,702.61,Retarget,Video,West
+2024-04-01,Summer Sale,Instagram Ads,44408.0,1246.0,122.0,1972.3,14720.44,Audience_B,Image,South
+2024-09-01,Brand Awareness,Meta Ads,33821.0,1252.0,120.0,1206.22,11756.43,Audience_A,Image,East
+2024-04-03,Holiday Special,Meta Ads,19945.0,386.0,29.0,628.0,4193.54,Retarget,Carousel,North
+2024-03-02,Summer Sale,Instagram Ads,28869.0,743.0,65.0,1905.64,5213.32,Retarget,Video,East
+2024-04-19,App Install Drive,Instagram Ads,49564.0,,,7982.27,17850.37,Retarget,Video,South
+2024-12-05,Brand Awareness,Google Ads,40486.0,1153.0,85.0,3137.5,10808.81,Audience_A,Image,Metro
+2024-11-11,Brand Awareness,Meta Ads,45535.0,1492.0,204.0,4461.67,25970.02,Audience_A,Video,East
+2024-09-14,Product Launch,Google Ads,28923.0,2117.0,299.0,5299.63,32188.44,Audience_B,Image,East
+2024-12-30,Product Launch,Instagram Ads,20212.0,386.0,8.0,540.81,975.09,Retarget,Carousel,Metro
+2024-10-30,App Install Drive,Instagram Ads,18375.0,581.0,21.0,1033.65,434.6,Audience_B,Video,South
+2024-01-03,App Install Drive,Google Ads,11776.0,174.0,17.0,405.86,,Audience_A,Video,East
+2024-03-01,Product Launch,Google Ads,6741.0,242.0,24.0,504.01,1944.17,Retarget,Carousel,East
+2024-05-28,Holiday Special,Meta Ads,25229.0,1299.0,34.0,2126.35,3662.56,Audience_B,Image,South
+2024-02-24,Brand Awareness,Instagram Ads,37484.0,517.0,53.0,1517.72,1540.93,Retarget,Image,West
+2024-12-04,Summer Sale,Instagram Ads,10941.0,553.0,43.0,1588.14,1198.78,Audience_A,Carousel,West
+2024-04-21,Summer Sale,Instagram Ads,35087.0,2322.0,336.0,4272.1,28057.49,Retarget,Carousel,West
+2024-04-03,App Install Drive,Google Ads,20173.0,1109.0,33.0,2607.72,1067.16,Audience_B,Image,North
+2024-10-25,Holiday Special,Google Ads,22119.0,1175.0,61.0,2616.37,5952.44,Audience_B,Video,North
+2024-02-14,Product Launch,Instagram Ads,29850.0,361.0,49.0,742.42,7180.45,Retarget,Image,North
+2024-09-20,App Install Drive,Meta Ads,6750.0,,27.0,693.35,1614.24,Audience_B,Carousel,Metro
+2024-01-11,Brand Awareness,Meta Ads,26338.0,1128.0,61.0,848.76,2548.2,Retarget,,South
+2024-03-24,Product Launch,Google Ads,11295.0,235.0,11.0,487.97,534.18,Audience_B,Image,West
+2024-02-25,Holiday Special,Meta Ads,18420.0,264.0,12.0,665.96,469.2,Retarget,Image,West
+2024-06-14,Brand Awareness,,4373.0,289.0,10.0,564.06,857.16,Retarget,Carousel,West
+2024-08-25,Product Launch,Meta Ads,20702.0,1633.0,116.0,3736.25,6571.34,Retarget,Image,North
+2024-08-13,Summer Sale,Meta Ads,29018.0,2304.0,245.0,2299.66,6332.02,Audience_A,Image,South
+2024-06-15,App Install Drive,Google Ads,40892.0,1809.0,210.0,3132.14,17390.84,Audience_A,Video,East
+2024-07-29,Holiday Special,Instagram Ads,12151.0,400.0,31.0,962.45,1127.79,Audience_A,Carousel,South
+2024-12-30,Summer Sale,Google Ads,14900.0,753.0,62.0,1590.23,3092.4,Audience_A,,
+2024-02-08,Summer Sale,Google Ads,17436.0,514.0,24.0,491.95,3056.22,Retarget,Video,West
+2024-04-05,App Install Drive,Meta Ads,26805.0,742.0,105.0,2029.34,6706.61,Retarget,Video,North
+2024-11-10,App Install Drive,Instagram Ads,20800.0,244.0,12.0,439.25,1054.25,Audience_A,Video,
+2024-01-13,App Install Drive,Instagram Ads,42235.0,1535.0,77.0,1785.86,7088.92,Audience_B,Video,North
+2024-09-29,Brand Awareness,Meta Ads,12737.0,827.0,79.0,426.8,9513.74,Retarget,Image,East
+2024-07-07,Brand Awareness,Meta Ads,1870.0,141.0,9.0,320.11,736.55,Audience_B,Carousel,North
+2024-06-19,App Install Drive,Meta Ads,28559.0,738.0,79.0,1233.07,9524.39,Audience_A,Carousel,North
+2024-02-22,Holiday Special,Meta Ads,36464.0,2506.0,102.0,1409.45,7994.25,Audience_A,Image,West
+2024-09-21,Holiday Special,Google Ads,28527.0,846.0,36.0,1226.17,4470.77,Audience_A,Video,North
+2024-07-08,Product Launch,Instagram Ads,44423.0,2174.0,285.0,5625.58,40058.51,,Carousel,North
+2024-12-07,Brand Awareness,Meta Ads,5917.0,95.0,5.0,146.91,290.14,Audience_A,Image,East
+2024-05-28,Product Launch,Meta Ads,11234.0,593.0,64.0,767.27,8336.27,Retarget,Carousel,West
+2024-04-28,App Install Drive,Instagram Ads,,1001.0,21.0,2292.42,2348.05,Audience_B,Video,North
+2024-09-03,Holiday Special,Meta Ads,26954.0,,32.0,1409.0,1010.2,Retarget,Video,West
+2024-10-30,Summer Sale,Instagram Ads,,2682.0,148.0,3630.26,11594.5,Audience_B,Video,West
+2024-10-16,Product Launch,,10497.0,580.0,32.0,546.93,1864.15,Audience_B,Video,South
+2024-07-13,Brand Awareness,Instagram Ads,,755.0,55.0,,7424.8,Audience_A,Carousel,East
+2024-12-05,Holiday Special,Instagram Ads,64843.0,1513.0,66.0,2050.52,5009.04,Retarget,Carousel,North
+2024-04-25,App Install Drive,Meta Ads,39652.0,1764.0,104.0,3510.72,7945.57,Audience_A,Image,West
+2024-10-03,Summer Sale,Meta Ads,30546.0,1040.0,119.0,2232.52,16791.15,Audience_A,Video,North
+2024-08-14,Product Launch,Meta Ads,34776.0,549.0,29.0,1345.03,952.24,Audience_B,Image,West
+2024-06-29,App Install Drive,Instagram Ads,12460.0,183.0,17.0,429.53,411.7,Audience_A,Video,Metro
+2024-01-30,Product Launch,Instagram Ads,31663.0,973.0,138.0,,20405.2,Audience_B,Image,East
+2024-04-12,Brand Awareness,Google Ads,43571.0,2032.0,98.0,6042.31,9278.32,Retarget,Video,West
+2024-09-05,Brand Awareness,Meta Ads,37885.0,1644.0,107.0,2312.12,13347.49,Audience_B,Image,North
+2024-01-17,Brand Awareness,Google Ads,1589.0,117.0,10.0,111.93,381.48,Audience_A,Video,North
+2024-05-22,App Install Drive,Instagram Ads,34783.0,2618.0,92.0,7420.39,10019.04,Audience_A,Image,Metro
+2024-08-04,Brand Awareness,Meta Ads,12795.0,351.0,36.0,718.88,2274.27,Retarget,Image,South
+2024-09-05,App Install Drive,Instagram Ads,25042.0,327.0,36.0,3467.1499999999996,1803.33,Retarget,Carousel,East
+2024-06-11,Brand Awareness,Google Ads,38952.0,1600.0,188.0,2926.64,16903.41,Audience_A,Image,East
+2024-08-26,Holiday Special,Instagram Ads,26883.0,1244.0,139.0,919.72,8520.74,Audience_B,Image,South
+2024-09-27,Product Launch,Instagram Ads,37343.0,1587.0,110.0,2049.56,6285.5,Audience_A,Carousel,Metro
+2024-10-12,Brand Awareness,Meta Ads,17244.0,689.0,79.0,1764.65,3083.9,Audience_B,Video,Metro
+2024-12-15,Brand Awareness,Google Ads,20601.0,565.0,51.0,670.07,6997.5,Audience_B,Image,South
+2024-01-06,Product Launch,Instagram Ads,5906.0,463.0,67.0,688.89,7684.11,Retarget,Video,East
+2024-08-01,Product Launch,Meta Ads,28386.0,1834.0,274.0,1793.34,21852.76,Audience_A,Video,East
+2024-01-18,Summer Sale,Instagram Ads,17508.0,447.0,26.0,834.17,1930.11,Audience_A,Image,South
+2024-08-24,Summer Sale,Meta Ads,29141.0,1093.0,36.0,591.84,3816.84,Audience_B,Video,North
+2024-04-25,Brand Awareness,Meta Ads,7548.0,576.0,34.0,668.9,1917.13,Retarget,Carousel,East
+2024-09-14,Holiday Special,Google Ads,39218.0,1545.0,32.0,4086.35,3681.61,Audience_B,Video,East
+2024-05-23,Summer Sale,Instagram Ads,17459.0,619.0,57.0,319.18,1598.57,Retarget,Carousel,South
+2024-10-09,Holiday Special,Google Ads,47142.0,1211.0,59.0,3079.89,8316.16,Audience_B,Carousel,North
+2024-07-26,Holiday Special,Meta Ads,16972.0,268.0,12.0,638.15,320.02,Audience_A,Carousel,West
+2024-05-03,App Install Drive,Google Ads,16790.0,790.0,32.0,1524.69,3990.6,Audience_A,Carousel,West
+2024-01-27,Holiday Special,Google Ads,4969.0,191.0,20.0,122.56,490.15,Audience_A,Video,West
+2024-02-14,Product Launch,Instagram Ads,42789.0,3351.0,217.0,4501.32,13139.03,Audience_B,Image,East
+2024-11-24,Product Launch,Instagram Ads,23766.0,1552.0,59.0,2892.86,1989.89,Audience_B,Video,West
+2024-01-05,Holiday Special,Instagram Ads,34045.0,1940.0,107.0,1363.96,15946.81,Audience_B,Carousel,Metro
+2024-04-15,Holiday Special,Instagram Ads,11680.0,531.0,54.0,1573.32,6471.4,Audience_B,Video,East
+2024-07-05,Holiday Special,Meta Ads,25535.0,1263.0,164.0,,23202.11,Audience_B,Video,West
+2024-04-16,Summer Sale,Instagram Ads,47489.0,2215.0,117.0,3715.39,9826.85,Retarget,Image,West
+2024-11-16,Holiday Special,Google Ads,46969.0,3315.0,110.0,2701.35,16201.87,Audience_B,Carousel,South
+2024-06-19,Product Launch,Google Ads,20226.0,1043.0,102.0,2301.2,9669.26,Retarget,Carousel,South
+2024-01-30,Holiday Special,Meta Ads,9635.0,732.0,45.0,1575.89,4715.58,Audience_A,Image,South
+2024-10-29,App Install Drive,Meta Ads,21947.0,1296.0,45.0,3877.99,1973.2,Audience_A,Video,North
+2024-03-29,Brand Awareness,Google Ads,43847.0,2914.0,377.0,4973.57,45643.09,Audience_B,Image,South
+2024-05-03,Holiday Special,Meta Ads,6197.0,234.0,29.0,463.33,1205.45,Retarget,Video,North
+2024-12-24,App Install Drive,Meta Ads,25209.0,477.0,59.0,1267.64,2335.77,Audience_B,,Metro
+2024-02-05,App Install Drive,Meta Ads,47435.0,2484.0,149.0,6443.07,14882.59,Audience_B,Carousel,Metro
+2024-10-20,Product Launch,,6060.0,341.0,34.0,676.43,751.8,Audience_A,Carousel,East
+2024-07-16,Holiday Special,Google Ads,15022.0,282.0,35.0,792.6,2796.05,Audience_A,Carousel,Metro
+2024-02-13,Brand Awareness,Google Ads,24382.0,1487.0,180.0,1182.98,3600.72,Audience_A,Carousel,West
+2024-10-13,Product Launch,Google Ads,23778.0,1608.0,,3027.51,27630.58,Retarget,Video,Metro
+2024-04-04,Brand Awareness,Google Ads,31791.0,529.0,32.0,392.31,1375.89,Audience_A,Carousel,North
+2024-02-23,Product Launch,Google Ads,29179.0,1482.0,186.0,1952.32,11112.89,Audience_B,Video,East
+2024-12-02,Brand Awareness,Google Ads,4744.0,257.0,9.0,500.18,991.3,Audience_B,Image,East
+2024-04-18,Holiday Special,Google Ads,41037.0,676.0,82.0,1476.56,9821.54,Retarget,Carousel,
+2024-02-21,App Install Drive,Google Ads,,402.0,58.0,309.58,4767.82,Audience_B,Carousel,East
+2024-10-25,App Install Drive,Google Ads,5875.0,253.0,7.0,156.92,,Retarget,Carousel,East
+2024-01-11,Brand Awareness,Instagram Ads,5837.0,,13.0,956.34,1180.67,Retarget,Video,West
+2024-02-21,Product Launch,Instagram Ads,8833.0,564.0,36.0,1609.62,3199.06,Audience_A,Image,West
+2024-11-04,Summer Sale,Google Ads,44123.0,2528.0,180.0,6043.52,14227.9,Audience_A,Image,North
+2024-01-11,Holiday Special,Meta Ads,42750.0,1379.0,131.0,1881.04,16512.55,Audience_A,Carousel,Metro
+2024-01-29,Product Launch,Google Ads,26373.0,1185.0,40.0,930.64,5693.45,Audience_B,Video,East
+2024-06-21,Summer Sale,Instagram Ads,31254.0,1661.0,131.0,2478.83,10375.17,Audience_B,Video,East
+2024-08-04,Brand Awareness,Instagram Ads,32728.0,674.0,55.0,1351.04,5259.42,Audience_B,Image,South
+2024-08-17,Product Launch,Google Ads,10121.0,128.0,12.0,287.42,575.27,Audience_A,Image,West
+2024-03-11,Brand Awareness,Google Ads,18303.0,1211.0,109.0,845.52,10198.1,Audience_A,Carousel,Metro
+2024-11-29,Summer Sale,Meta Ads,8354.0,300.0,29.0,542.75,1783.1,Audience_A,Carousel,East
+2024-02-08,Summer Sale,Meta Ads,7411.0,503.0,61.0,599.91,8681.18,Audience_B,Video,East
+2024-09-13,Brand Awareness,Meta Ads,7533.0,456.0,11.0,690.18,958.29,Retarget,,Metro
+2024-04-04,App Install Drive,Meta Ads,7089.0,472.0,67.0,262.04,9897.76,Audience_A,Video,North
+2024-11-27,App Install Drive,Google Ads,25846.0,1362.0,31.0,1077.54,1132.2,Retarget,Video,Metro
+2024-05-14,Product Launch,Meta Ads,33698.0,801.0,61.0,799.82,3317.26,Audience_B,Image,South
+2024-04-07,App Install Drive,Meta Ads,28832.0,317.0,16.0,845.04,662.43,Audience_B,Carousel,South
+2024-08-11,Holiday Special,Instagram Ads,42913.0,984.0,27.0,1978.72,3220.56,Retarget,Image,North
+2024-11-25,Product Launch,Instagram Ads,27478.0,549.0,63.0,609.61,6157.69,Audience_B,Carousel,Metro
+2024-04-20,App Install Drive,Google Ads,9531.0,411.0,8.0,232.02,735.42,Retarget,Carousel,South
+2024-01-16,App Install Drive,Instagram Ads,18400.0,1365.0,165.0,3488.73,22664.28,Audience_A,Video,Metro
+2024-04-22,App Install Drive,Google Ads,37824.0,2858.0,422.0,7119.88,49955.75,Audience_B,Carousel,North
+2024-11-29,Summer Sale,Google Ads,27026.0,359.0,50.0,261.3,2858.35,Retarget,Carousel,Metro
+2024-11-10,Holiday Special,Instagram Ads,71626.0,3171.0,234.0,1775.8,14882.0,Audience_A,Carousel,East
+2024-10-28,Summer Sale,Meta Ads,4340.0,94.0,2.0,192.12,94.02,Retarget,Video,Metro
+2024-10-27,Brand Awareness,Instagram Ads,30809.0,1661.0,173.0,4334.19,10767.51,Retarget,Carousel,Metro
+2024-01-26,App Install Drive,Google Ads,44894.0,2373.0,52.0,2341.99,6518.77,Audience_A,Carousel,East
+2024-08-07,Holiday Special,Instagram Ads,46747.0,3302.0,91.0,7363.88,3476.05,Audience_A,Carousel,West
+2024-06-16,App Install Drive,Meta Ads,46039.0,2938.0,438.0,1550.37,50336.08,Retarget,Video,West
+2024-08-01,App Install Drive,Meta Ads,11304.0,393.0,23.0,914.59,2555.17,,Image,North
+2024-12-17,App Install Drive,Instagram Ads,19324.0,831.0,76.0,1600.27,3595.86,Audience_B,Carousel,North
+2024-10-29,Product Launch,Meta Ads,36461.0,1208.0,141.0,1849.46,6408.2,Retarget,Video,West
+2024-10-22,App Install Drive,Google Ads,48204.0,3559.0,99.0,7954.52,4332.01,Audience_A,Carousel,West
+2024-02-27,Brand Awareness,Google Ads,40932.0,2514.0,58.0,4932.64,8258.72,Audience_B,Carousel,North
+2024-12-20,Summer Sale,Instagram Ads,,150.0,7.0,315.78,390.74,Audience_B,Image,West
+2024-05-05,Product Launch,Meta Ads,47994.0,3195.0,317.0,3959.78,16879.2,Audience_A,Video,Metro
+2024-02-11,Product Launch,Google Ads,16905.0,684.0,66.0,1350.31,1898.09,Audience_B,Carousel,South
+2024-12-26,Product Launch,Instagram Ads,48645.0,2920.0,278.0,1566.65,18583.97,Retarget,Video,South
+2024-01-15,Holiday Special,Instagram Ads,7297.0,549.0,12.0,485.57,1622.43,Audience_A,Image,North
+2024-09-03,App Install Drive,Instagram Ads,37444.0,2816.0,421.0,6477.91,24139.62,Audience_B,Carousel,South
+2024-01-08,Product Launch,,39498.0,2892.0,67.0,,4965.65,Audience_B,Image,Metro
+2024-02-06,Brand Awareness,,18174.0,970.0,120.0,688.03,8420.66,Retarget,Video,West
+2024-06-27,App Install Drive,Instagram Ads,26363.0,989.0,36.0,2155.3,4133.17,Retarget,Image,South
+2024-12-24,Holiday Special,Meta Ads,67057.0,1361.0,63.0,1746.39,6469.4,Retarget,Video,East
+2024-08-01,Product Launch,Instagram Ads,36139.0,2372.0,147.0,5723.6,5675.81,Audience_B,Carousel,North
+2024-12-23,Holiday Special,Instagram Ads,50592.0,3704.0,202.0,,6203.98,Audience_B,Carousel,
+2024-03-20,Holiday Special,Instagram Ads,42932.0,3047.0,371.0,3608.4,51397.01,Audience_B,Image,Metro
+2024-08-02,App Install Drive,Meta Ads,16511.0,432.0,22.0,546.53,622.14,Audience_A,Carousel,North
+2024-03-15,App Install Drive,Meta Ads,22045.0,1242.0,146.0,3142.09,20870.33,Retarget,Video,Metro
+2024-08-11,Product Launch,Instagram Ads,3716.0,230.0,24.0,260.08,3203.89,Audience_A,Image,North
+2024-09-02,App Install Drive,Instagram Ads,1463.0,101.0,7.0,92.99,901.16,Retarget,Image,East
+2024-06-26,Holiday Special,Google Ads,29386.0,1925.0,284.0,5450.1,40158.33,Audience_A,Carousel,North
+2024-04-08,Holiday Special,Meta Ads,30086.0,599.0,35.0,508.02,3484.64,Retarget,Image,Metro
+2024-07-24,Brand Awareness,Instagram Ads,40182.0,2827.0,142.0,6326.74,14462.94,Retarget,Video,East
+2024-12-26,Brand Awareness,Google Ads,42984.0,598.0,31.0,1087.71,1311.53,Audience_B,Image,Metro
+2024-03-22,App Install Drive,Instagram Ads,22029.0,317.0,22.0,534.15,1730.62,Retarget,Image,North
+2024-03-29,App Install Drive,Google Ads,29132.0,1964.0,204.0,3039.14,16226.92,Audience_A,,East
+2024-05-09,Holiday Special,Google Ads,30670.0,2122.0,,1069.72,7858.47,Retarget,Video,North
+2024-06-13,Summer Sale,Google Ads,25426.0,1882.0,244.0,4433.48,10203.08,Audience_B,Image,South
+2024-09-07,Summer Sale,Meta Ads,1215.0,38.0,1.0,25.94,116.72,Retarget,Image,North
+2024-06-09,Holiday Special,Meta Ads,41635.0,3314.0,166.0,2102.99,7417.51,,Carousel,West
+2024-02-25,Summer Sale,Google Ads,7256.0,298.0,32.0,528.13,4223.61,Audience_B,Video,Metro
+2024-06-30,Product Launch,Meta Ads,37547.0,2974.0,,8824.57,,Audience_B,Video,South
+2024-07-11,Holiday Special,Meta Ads,2820.0,167.0,10.0,86.42,724.53,Audience_A,Video,East
+2024-07-02,Product Launch,Meta Ads,49821.0,1339.0,67.0,897.75,2969.85,Retarget,Video,North
+2024-11-14,Summer Sale,Instagram Ads,20989.0,1646.0,205.0,3857.44,18412.15,Retarget,Video,Metro
+2024-01-31,Brand Awareness,Instagram Ads,2230.0,144.0,5.0,300.57,,Audience_B,Image,North
+2024-10-17,Brand Awareness,Google Ads,36525.0,564.0,81.0,630.22,10672.07,Audience_A,Image,Metro
+2024-03-01,Brand Awareness,Google Ads,12962.0,935.0,42.0,1131.78,2417.77,Audience_B,Carousel,North
+2024-10-28,App Install Drive,Meta Ads,33769.0,733.0,44.0,1288.88,5435.64,Audience_B,Carousel,East
+2024-10-14,Summer Sale,Google Ads,36897.0,594.0,41.0,911.07,1032.19,Audience_B,Carousel,Metro
+2024-11-30,Holiday Special,Instagram Ads,17790.0,1240.0,43.0,2808.46,3675.62,Audience_B,Image,West
+2024-04-06,App Install Drive,Meta Ads,36228.0,732.0,103.0,2045.29,13943.21,Retarget,Carousel,East
+2024-02-01,Brand Awareness,,21028.0,672.0,68.0,934.01,2672.8,Retarget,Image,North
+2024-08-13,Holiday Special,Google Ads,11313.0,879.0,92.0,1679.76,,Audience_B,Image,North
+2024-07-26,Summer Sale,Instagram Ads,6840.0,160.0,13.0,269.01,899.2,Audience_B,Carousel,West
+2024-04-23,App Install Drive,Instagram Ads,17149.0,258.0,24.0,679.61,2742.9,Audience_A,Carousel,West
+2024-06-24,Product Launch,Google Ads,,359.0,21.0,260.06,2906.56,Audience_B,Image,Metro
+2024-05-09,Summer Sale,,24345.0,1889.0,88.0,4446.55,8013.99,Audience_A,Image,North
+2024-07-01,App Install Drive,Meta Ads,14865.0,321.0,44.0,423.59,3008.31,Audience_A,Image,South
+2024-06-05,,Meta Ads,33363.0,449.0,23.0,746.5,1138.67,Retarget,Carousel,East
+2024-01-19,Brand Awareness,Meta Ads,8853.0,684.0,53.0,1178.27,3482.87,Audience_A,Video,South
+2024-10-24,Product Launch,Google Ads,39762.0,2613.0,335.0,7746.03,41160.43,Audience_A,Image,East
+2024-04-27,Holiday Special,Google Ads,40472.0,461.0,12.0,677.06,1150.14,Audience_B,Video,North
+2024-12-13,Holiday Special,Instagram Ads,30145.0,732.0,42.0,1735.95,3475.0,Audience_A,Video,East
+2024-03-03,Product Launch,Google Ads,12549.0,,56.0,713.57,5621.16,Audience_B,Carousel,South
+2024-04-07,Holiday Special,Meta Ads,18864.0,661.0,41.0,971.17,1557.5,Audience_A,Video,South
+2024-05-09,Holiday Special,Instagram Ads,8489.0,593.0,44.0,755.2,6238.06,Audience_B,Carousel,West
+2024-08-25,App Install Drive,Meta Ads,20506.0,480.0,44.0,940.7,2064.0,Audience_B,Carousel,Metro
+2024-02-22,Product Launch,Google Ads,40434.0,1180.0,150.0,2772.61,18385.95,Retarget,Carousel,Metro
+2024-01-09,Product Launch,Google Ads,38268.0,2386.0,307.0,5394.36,43200.3,Audience_B,Image,South
+2024-02-04,Brand Awareness,Meta Ads,4240.0,286.0,9.0,709.2,1129.54,Retarget,Video,South
+2024-09-13,Holiday Special,Instagram Ads,31825.0,1903.0,260.0,3723.63,9394.83,Audience_B,Image,South
+2024-01-12,Summer Sale,Meta Ads,28518.0,781.0,57.0,936.49,2150.5,Audience_B,Video,Metro
+2024-08-15,Brand Awareness,Google Ads,11492.0,644.0,49.0,767.57,4535.55,Audience_A,Video,West
+2024-11-01,Holiday Special,Instagram Ads,69697.0,4293.0,106.0,7241.96,6754.54,Retarget,Image,North
+2024-05-24,Product Launch,Meta Ads,49247.0,3844.0,335.0,7824.33,17004.36,Audience_B,Carousel,South
+2024-10-15,Product Launch,Meta Ads,18400.0,1174.0,32.0,2279.93,1135.92,Audience_A,Video,East
+2024-08-13,Summer Sale,Meta Ads,23785.0,674.0,50.0,404.27,3919.01,Retarget,Image,North
+2024-09-02,Brand Awareness,Meta Ads,17692.0,300.0,35.0,874.71,5113.84,Audience_B,Image,West
+2024-06-12,Summer Sale,Instagram Ads,28689.0,1553.0,123.0,2647.93,14576.85,Audience_A,Image,West
+2024-11-05,Summer Sale,Meta Ads,21536.0,1040.0,43.0,686.09,2634.2,Audience_A,Image,South
+2024-09-15,Brand Awareness,Instagram Ads,28594.0,1773.0,158.0,4701.41,17433.62,Audience_B,Video,West
+2024-05-06,App Install Drive,Instagram Ads,7159.0,89.0,10.0,222.95,408.77,Audience_B,Video,West
+2024-01-05,Product Launch,Meta Ads,32085.0,1016.0,46.0,2816.42,5467.19,Audience_A,Image,Metro
+2024-12-20,Holiday Special,Google Ads,35307.0,2072.0,295.0,6192.75,23168.12,Audience_B,Image,West
+2024-08-24,App Install Drive,Google Ads,36450.0,883.0,,1380.8,9817.93,Retarget,Carousel,Metro
+2024-11-04,Brand Awareness,Google Ads,27331.0,1240.0,89.0,2587.13,8967.13,Audience_B,Image,North
+2024-04-08,App Install Drive,Meta Ads,32334.0,2453.0,264.0,17275.350000000002,37478.38,Audience_B,Video,Metro
+2024-11-19,App Install Drive,Google Ads,26343.0,2102.0,50.0,2289.02,3017.0,Retarget,Image,Metro
+2024-08-08,Product Launch,Meta Ads,42973.0,3386.0,350.0,7768.13,51436.1,Retarget,Video,West
+2024-04-07,Holiday Special,Google Ads,43292.0,980.0,140.0,1025.99,8737.21,Retarget,Image,Metro
+2024-04-14,Holiday Special,Google Ads,26009.0,1611.0,80.0,1040.94,4719.27,,Carousel,Metro
+2024-08-21,Summer Sale,Instagram Ads,16194.0,1143.0,108.0,2497.56,2393.91,Audience_B,Image,East
+2024-10-20,Holiday Special,Google Ads,19646.0,206.0,22.0,443.59,549.83,Retarget,Image,West
+2024-06-16,Product Launch,Instagram Ads,32099.0,1129.0,101.0,2589.26,7843.99,Audience_B,Carousel,North
+2024-07-13,Summer Sale,Meta Ads,39523.0,585.0,53.0,902.6,7107.69,Audience_B,Image,South
+2024-07-04,App Install Drive,Instagram Ads,16504.0,707.0,92.0,892.42,4144.41,Retarget,Image,Metro
+2024-03-02,Holiday Special,Instagram Ads,7571.0,115.0,7.0,293.41,146.5,Audience_A,Carousel,North
+2024-02-11,Summer Sale,Google Ads,14833.0,885.0,130.0,553.51,4234.14,Retarget,Image,South
+2024-04-01,Summer Sale,Instagram Ads,21528.0,248.0,29.0,207.35,2343.31,Audience_B,Image,Metro
+2024-10-22,Product Launch,Instagram Ads,49780.0,3152.0,429.0,4986.78,38447.2,Retarget,Video,North
+2024-04-17,Brand Awareness,Instagram Ads,14382.0,481.0,48.0,1355.11,6963.25,Audience_B,Image,North
+2024-06-30,Summer Sale,Google Ads,6724.0,454.0,50.0,893.96,6333.85,Audience_A,Video,North
+2024-08-14,Summer Sale,Instagram Ads,34765.0,503.0,14.0,396.57,1862.82,Audience_A,Carousel,Metro
+2024-07-02,Product Launch,Google Ads,18232.0,980.0,139.0,2155.28,13083.18,Audience_A,Image,North
+2024-02-11,Brand Awareness,Instagram Ads,12182.0,577.0,63.0,1368.5,,Audience_A,Image,East
+2024-09-02,Product Launch,Instagram Ads,40335.0,880.0,129.0,2317.3,54685.200000000004,Audience_A,Carousel,West
+2024-08-03,App Install Drive,Google Ads,22560.0,1280.0,47.0,3365.91,5933.04,Retarget,Video,Metro
+2024-10-05,Summer Sale,Google Ads,35812.0,1646.0,203.0,2213.79,22677.88,Retarget,Image,West
+2024-07-31,Summer Sale,Google Ads,35618.0,818.0,35.0,1457.8,4543.83,Audience_A,Video,East
